@@ -1,0 +1,88 @@
+/* Global Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Outfit', sans-serif;
+    color: #172B4D;
+}
+
+/* Backgrounds */
+.stApp {
+    background-color: #F8F9FA;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #0E1117;
+    border-right: 1px solid #ddd;
+}
+
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] .stMarkdown {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+/* Card Styling with more padding */
+div[data-testid="metric-container"] {
+    background-color: white;
+    padding: 25px;
+    /* Increased padding */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    /* Softer shadow */
+    border: 1px solid #E1E4E8;
+    margin-bottom: 20px;
+}
+
+/* Simulation Box */
+.sim-box {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin-bottom: 30px;
+}
+
+/* Narrative Box */
+.narrative-box {
+    background-color: white;
+    padding: 30px;
+    /* More breathing room */
+    border-left: 8px solid #0052CC;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    /* More prominence */
+    margin-bottom: 40px;
+    margin-top: 10px;
+}
+
+/* Tabs Styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 500;
+    font-size: 1rem;
+    border: 1px solid #eee;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #0052CC !important;
+    color: white !important;
+    border: none;
+}
